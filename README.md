@@ -4,10 +4,10 @@
 
 <div align="center">
   
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithish-marneni/)
-  [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mnithishj1@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/nithishchowdary-python)
+  [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marneninithish71@gmail.com)
   [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nithishmarneni)
-  [![Phone](https://img.shields.io/badge/Phone-(409)%20351--9130-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+14093519130)
+  [![Phone](https://img.shields.io/badge/Phone-(409)%20351--9130-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+13103071909)
   
 </div>
 
